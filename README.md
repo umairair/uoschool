@@ -4,9 +4,9 @@ An unfinished course scheduler for University of Ottawa students, with a Django 
 
 What works:
 
-- **Course search.** `GET /api/search-course/?query=...` searches a PostgreSQL table of course codes and names, by code or by name ([`api/views.py`](api/views.py)).
-- **Live section lookup.** `GET /api/scrape-course/?courseCode=...` fetches the current sections, components, times and instructors for a course from uOttawa's public class search, by carrying the PeopleSoft session token through the search form and parsing the result with BeautifulSoup ([`api/utils/coursescraper.py`](api/utils/coursescraper.py)).
-- **Frontend.** A search box, a popup to choose a section, and an empty weekly timetable grid ([`frontend/src/scheduler`](frontend/src/scheduler)).
+- `GET /api/search-course/?query=...` searches a PostgreSQL table of course codes and names, by code or by name ([`api/views.py`](api/views.py)).
+- `GET /api/scrape-course/?courseCode=...` fetches the current sections, components, times and instructors for a course from uOttawa's public class search, by carrying the PeopleSoft session token through the search form and parsing the result with BeautifulSoup ([`api/utils/coursescraper.py`](api/utils/coursescraper.py)).
+- The frontend has a search box, a popup to choose a section, and an empty weekly timetable grid ([`frontend/src/scheduler`](frontend/src/scheduler)).
 
 Not done: placing chosen sections on the timetable, and the home page. The term is hardcoded to the one current when this was written.
 
